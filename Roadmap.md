@@ -12,6 +12,9 @@ Add support for sending JSON preset definition to some or all supported amp type
 ## Post 0.5.X
 Review project progress, decide whether to add further features or move on to other projects.
 
+## Cosmetic fixes
+Too many to list at the moment
+
 ## Other enhancements
 These will be worked on opportunistically.  Any given item may or may not be integrated into any given release listed above.
 
