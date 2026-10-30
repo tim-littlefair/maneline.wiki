@@ -1,8 +1,10 @@
 # Status
 
-As at baseline releases v0.3.3 and v0.3.6 (described below), the application is under development using a primary development environment of Ubuntu 26.04.1 LTS 'Resolute Racoon'.
+## Development environment
 
-The development environment can be constructed by running the script scripts/rebuild_sdk.sh, supplying a tag which will be used as the SDK directory name, which will sit in the filesystem as a sibling alongside the cloned sandbox of the maneline git repository.  Typical usage for the primary developer is:
+As at baseline releases v0.3.3 and v0.3.6 (described below), the application is under development using a primary development environment of Ubuntu 26.04.1 LTS 'Resolute Racoon'.  I would expect that it would be relatively easy to reproduce a viable build environment on a Debian or Debian-based OS providing the major SDK dependencies (Java JDK 25, Lua 5.4, Python 3.14) are supported.
+
+The development environment can be constructed by running the script scripts/rebuild_sdk.sh, supplying a tag which will be used as the directory name for a development SDK for the project, which will sit in the filesystem as a sibling alongside the cloned sandbox of the maneline git repository.  Typical usage for the primary developer is:
 
 ```
 ./scripts/rebuild_sdk.sh ml-sdk-YYMMDDx
@@ -21,7 +23,24 @@ The primary test environment is a suite of Raspberry Pi hardware including insta
 
 Software is deployed to the test devices using the balena.io framework.
 
+The software can also be tested on the Linux development environment by running the script scripts/run_web_cli.sh.
 
+The SDK and runtime scripts have also been successfully run at various times on out-of-support Macbook Pro computers running macOS versions between 10.12 and 15.7.  This platform is not tested often and it is not a priority to repair it if it breaks.
+
+## Runtime capabilities
+
+When run on a supported RPi device with a USB connection to a supported Fender modelling amplifier
+and a directly connected HDMI or LCD display, the display will show a screen with the following items displayed:
+- the project icon/logo
+- the version number of the Maneline application
+- the Fender amplifier model name and firmware version
+- the slot number and name of the preset selected on the amplifier
+- the names of the stomp/modulation/amp/delay/reverb components which make up the preset's signal chain
+- the HTTP (not HTTPS) URL for the web server running on the RPi which is serving a UI enabling presets to be set remotely
+- a 2D barcode for the URL above.
+
+Assuming that the RPi is on a local wifi or ethernet network, other devices on the network can access the UI using 
+![alt](https://github.com/tim-littlefair/maneline/blob/main/docs/images/monitor-attached-to-pi-displaying-webui.png)
 
 # Baseline releases
 
