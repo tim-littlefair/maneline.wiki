@@ -35,12 +35,17 @@ and a directly connected HDMI or LCD display, the display will show a screen wit
 - the version number of the Maneline application
 - the Fender amplifier model name and firmware version
 - the slot number and name of the preset selected on the amplifier
-- the names of the stomp/modulation/amp/delay/reverb components which make up the preset's signal chain
+- the names of the stomp/modulation/amp/delay/reverb software models which make up the preset's signal chain
 - the HTTP (not HTTPS) URL for the web server running on the RPi which is serving a UI enabling presets to be set remotely
 - a 2D barcode for the URL above.
 
-Assuming that the RPi is on a local wifi or ethernet network, other devices on the network can access the UI using 
-![alt](https://github.com/tim-littlefair/maneline/blob/main/docs/images/monitor-attached-to-pi-displaying-webui.png)
+Assuming that the RPi is on a local wifi or ethernet network, other devices on the network can access the UI using a web browser.
+The UI is presently optimized for display on a non-Retina iPad, but can be presented on a workstation/laptop or any other reasonably
+sized landscape tablet:
+
+![Maneline web UI on iPad](https://github.com/tim-littlefair/maneline/blob/main/docs/images/monitor-attached-to-pi-displaying-webui.png)
+
+The web UI allows the user to switch presets using the browser.  It also allows the user to download logs and preset data exported from the amplifier for inspection.
 
 # Baseline releases
 
